@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Unbanned WhatsApp • Official Tool</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:'Orbitron',sans-serif;
+  background:radial-gradient(circle at top,#0f0033,#000);
+  color:#fff;
+}
+.container{
+  max-width:950px;
+  margin:auto;
+  padding:30px;
+}
+header{
+  text-align:center;
+  margin-bottom:40px;
+}
+header h1{
+  color:#00ffff;
+  text-shadow:0 0 25px #ff00ff;
+}
+header span{
+  color:#ff00ff;
+}
+
+.card{
+  background:rgba(0,0,0,.65);
+  border-radius:20px;
+  padding:25px;
+  margin-bottom:30px;
+  box-shadow:0 0 25px #00ffff;
+}
+
+.card h2{
+  margin-bottom:15px;
+  color:#ff00ff;
+  text-shadow:0 0 10px #00ffff;
+}
+
+ul{
+  list-style:none;
+  display:grid;
+  gap:12px;
+}
+li{
+  padding:14px;
+  background:#111;
+  border-radius:12px;
+  box-shadow:0 0 10px #00ffff;
+}
+
+input,textarea{
+  width:100%;
+  padding:15px;
+  border-radius:14px;
+  border:none;
+  font-size:1rem;
+  margin-bottom:15px;
+}
+
+button{
+  width:100%;
+  padding:15px;
+  border:none;
+  border-radius:14px;
+  font-weight:bold;
+  font-size:1rem;
+  cursor:pointer;
+  background:#ff00ff;
+  color:#fff;
+  box-shadow:0 0 20px #00ffff;
+  transition:.3s;
+}
+button:hover{
+  background:#00ffff;
+  color:#000;
+}
+
+.result{
+  margin-top:15px;
+  padding:15px;
+  background:#111;
+  border-radius:12px;
+  box-shadow:0 0 15px #ff00ff;
+}
+
+footer{
+  text-align:center;
+  opacity:.7;
+  font-size:.85rem;
+  margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+<h1>UNBANNED <span>WHATSAPP</span></h1>
+<p>Tool Informasi & Panduan Resmi Pemulihan Akun</p>
+</header>
+
+<div class="card">
+<h2>🔍 Cek Status Nomor (Simulasi)</h2>
+<input type="text" id="nomor" placeholder="Masukkan nomor (628xxxx)">
+<button onclick="cek()">CEK STATUS</button>
+<div class="result" id="hasil">Status akan muncul di sini</div>
+</div>
+
+<div class="card">
+<h2>🛑 Penyebab Umum Nomor BANNED</h2>
+<ul>
+<li>Spam chat / broadcast berlebihan</li>
+<li>Menggunakan bot / script agresif</li>
+<li>WhatsApp MOD / third-party</li>
+<li>Banyak laporan dari user lain</li>
+<li>Aktivitas login tidak normal</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>🔓 Panduan Unbanned WhatsApp</h2>
+<ul>
+<li>1️⃣ Buka WhatsApp</li>
+<li>2️⃣ Pilih "Request a review"</li>
+<li>3️⃣ Isi alasan dengan sopan</li>
+<li>4️⃣ Tunggu proses 1–24 jam</li>
+<li>5️⃣ Jika gagal, tunggu 30–60 hari</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>✍️ Generator Teks Request Review</h2>
+<textarea id="alasan" rows="4" placeholder="Tulis alasan singkat (opsional)"></textarea>
+<button onclick="generate()">BUAT TEKS</button>
+<div class="result" id="teks"></div>
+</div>
+
+<div class="card">
+<h2>⚠️ RULES PALING PENTING</h2>
+<ul>
+<li>🚫 DILARANG menggunakan nomor utama</li>
+<li>⚠️ Gunakan nomor cadangan / bot only</li>
+<li>❌ Owner & developer tidak bertanggung jawab atas banned</li>
+<li>✅ Menggunakan website berarti SETUJU</li>
+</ul>
+</div>
+
+<footer>
+<p>© 2026 Unbanned WhatsApp • All Rights Reserved</p>
+</footer>
+
+</div>
+
+<script>
+function cek(){
+  const n = document.getElementById("nomor").value;
+  const h = document.getElementById("hasil");
+  if(!n){
+    h.innerHTML="❌ Nomor belum diisi";
+    return;
+  }
+  const s = Math.random()>0.5 
+    ? "✅ AKTIF / AMAN" 
+    : "⛔ TERINDIKASI BANNED";
+  h.innerHTML="📱 Nomor: <b>"+n+"</b><br>Status: <b>"+s+"</b>";
+}
+
+function generate(){
+  const t = document.getElementById("teks");
+  t.innerHTML =
+`Hello WhatsApp Support,
+
+My account was banned unintentionally. I believe this was a mistake.
+I will comply with all WhatsApp policies and avoid any violations in the future.
+
+Thank you for reviewing my account.
+
+Regards.`;
+}
+</script>
+
+</body>
+  </html>
